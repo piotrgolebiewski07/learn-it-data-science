@@ -221,4 +221,5 @@ __marimo__/
 .streamlit/secrets.toml
 
 lekcja_14.py
+lekcja_17.py
 *.db
